@@ -1,0 +1,62 @@
+*{
+    margin: 0px;
+    padding: 0px;
+  
+}
+header{
+    background-color: black;
+    padding: 10px;
+    position: fixed;
+    background-color: #00000070;
+   
+}
+header>nav>a{
+    text-decoration: none;
+    color: white;
+    font-size: 23px;
+    /* border: 2px solid red; */
+    padding: 0px 20px;
+    position: relative;
+    bottom: 35px;
+}
+header>nav{
+    width: 900px;
+    margin-left: 800px;
+    margin-top: -30px;
+}
+header>nav>a:hover{
+    color: rgb(198, 110, 198);
+}
+#div1{
+    background-image: url(https://knight-bite.com/res/menu/banner.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 650px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(2,1fr);
+    padding-left: 100px;
+    padding-top: 100px;
+    
+}
+#div1>a{
+    text-decoration: none;
+    color: white;
+    font-size: 30px;
+    font-variant: small-caps;
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+}
+img{
+    padding: 10px;
+}
+#div1>img:hover{
+    color: gray;
+
+}
+footer>p{
+    background-color: magenta;
+    padding: 20px;
+    text-align: center;
+}

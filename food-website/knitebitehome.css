@@ -1,0 +1,282 @@
+*{
+    margin: 0px;
+    padding: 0px;
+  
+}
+header{
+    background-color: black;
+    padding: 10px;
+    position: fixed;
+    background-color: #00000070;
+   
+}
+header>nav>a{
+    text-decoration: none;
+    color: white;
+    font-size: 23px;
+    /* border: 2px solid red; */
+    padding: 0px 20px;
+    position: relative;
+    bottom: 35px;
+}
+header>nav{
+    width: 900px;
+    margin-left: 1000px;
+    margin-top: -30px;
+}
+header>nav>a:hover{
+    color: rgb(198, 110, 198);
+}
+#div1{
+    background-image: url(https://knight-bite.com/res/index/app-link-background.svg);
+    padding-top: 200px;
+    text-align: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height:550px;
+    
+}
+#div1>h1{
+    color: white;
+    font-size: 90px;
+    padding: 50px 10px;
+}
+#div1>p{
+    color: white;
+    font-size: 25px;
+    padding: 10px;
+}
+#order{
+    width:170px;
+    padding: 14px;
+    background-color: #FF5672;
+    color: white;
+    font-weight: bold;
+    border: none;
+    font-size:16px;
+    border-radius: 8px;
+}
+#div1>img{
+    padding: 10px;
+    margin-top: -40px;
+    height: 150px;
+    width: 150px;
+}
+#div1>img:hover{
+    height: 210px;
+    width: 210px;
+}
+#div2{
+    background-color: whitesmoke;
+    height: 700px;
+
+}
+ #div2>h1{
+    padding: 70px;
+    margin-left:620px ;
+    font-size: 60px;
+}
+
+#div2>span>img{
+    height: 210px;
+    padding: 50px 12px;
+    position: relative;
+    left: 160px;
+}
+#span1>p{
+    margin-left:190px;
+    margin-top: -30px;
+    font-weight:40px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+}
+#span2>p{
+    margin-left: 440px;
+    margin-top: -20px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#span2{
+    position: relative;
+    /* left: 230px; */
+    bottom: 330px;
+    margin-left: 220px;
+}
+#span3{
+    position: relative;
+    /* left: 450px; */
+    bottom: 650px;
+    margin-left: 420px;
+}
+#span3>p{
+    margin-left: 670px;
+    margin-top: -30px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#span4{
+    position: relative;
+    /* left: 710px; */
+    bottom: 980px;
+    margin-left: 660px;
+}
+#span4>p{
+      margin-left: 880px;
+      margin-top: -20px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#span5{
+    position: relative;
+    /* left: 980px; */
+    bottom: 1320px;
+    margin-left: 900px;
+}
+#span5>p{
+      margin-left:1120px;
+      margin-top: -10px;
+      font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#div3{
+    background-image: url(https://knight-bite.com/res/index/banner-1.webp);
+    padding-top: 200px;
+    text-align: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height:800px;
+}
+#div3>h1{
+     color: white;
+    font-size: 120px;
+    padding:240px 10px;
+    text-transform: capitalize;
+}
+#div4{
+    background-image: url(https://knight-bite.com/res/index/banner-2.webp);
+    padding-top: 200px;
+    text-align: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 850px;
+}
+#div4>h1{
+     color: white;
+    font-size: 120px;
+    padding-top: 170px;
+    text-align: center;
+    text-transform: capitalize;
+}
+#div4>button{
+    padding: 10px;
+    width: 200px;
+    border-radius: 12px;
+    border: 1px solid white;
+    font-size: 20px;
+    margin-top: 200px;
+    /* background-color:rgb(48, 45, 45); */
+    color: white;
+    background-color: #00000020;
+}
+#div5{
+      background-color: whitesmoke;
+    height: 700px;
+}
+#div5>h1{
+       font-size: 60px;
+       padding: 60px 0px;
+    text-align: center;
+    color: rgb(145, 135, 135);
+    font-family: serif;
+}
+#span6>h1{
+   color: rgb(142, 135, 135);
+   padding-bottom: 30px;
+    padding-left: 50px;
+}
+#span6>p{
+    padding: 10px 100px 30px;
+    margin-top: -35px;
+    line-height: 20px;
+    font-size: 20px;
+}
+i{
+    position: relative;
+    left: 50px;
+    top: 10px;
+}
+#span7>h1{
+   color: rgb(142, 135, 135);
+   padding-left: 400px;
+   position: relative;
+   bottom: 240px;
+  
+}
+#span7>ul{
+    margin-left: 420px;
+    padding-top: 20px;
+    margin-top: -240px;
+    line-height: 40px;
+      font-size: 20px;
+}
+#span7>ul:nth-child(1 2 3){
+    color: rgb(217, 63, 46);
+}
+#span8>p{
+    margin-left: 700px;
+    margin-top: -230px;
+    line-height: 30px;
+      font-size: 20px;
+     line-height: 30px ;
+}
+#email{
+    width: 300px;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 20px;
+    border: 1px solid;
+     margin-left: 700px;
+     margin-top: -300px;
+    }
+#span9>h1{
+    color: rgb(142, 135, 135);
+   padding-bottom: 30px;
+    padding-left: 50px;
+    padding-top: 50px;
+}
+#span9>p{
+    padding: 30px 60px 30px;
+    margin-top: -35px;
+    line-height: 20px;
+    font-size: 20px;
+    line-height: 30px;
+}
+#span10>h1{
+   color: rgb(142, 135, 135);
+   padding-left: 400px;
+   margin-top: -275px;
+}
+#span10>ul{
+   margin-left: 400px;
+   padding-top: 30px;
+   font-size: 20px;
+   line-height: 30px;
+}
+#span11>h1{
+     color: rgb(142, 135, 135);
+     padding-left: 700px;
+     margin-top: -160px;
+}
+#span12{
+      margin-left: 650px;
+}
+#span12>i{
+    margin-right: 20px;
+    margin-top: 30px;
+}
+
+footer{
+    padding-top: 200px;
+    text-align: center;
+}
+footer>p{
+    background-color: magenta;
+    padding: 20px;
+    text-align: center;
+}
